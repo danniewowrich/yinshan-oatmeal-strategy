@@ -35,14 +35,14 @@
   .hero h1 { font-family: 'Noto Serif SC', serif; font-weight: 900; font-size: 56px; line-height: 1.1; color: var(--primary-deep); letter-spacing: -1px; margin-bottom: 8px; }
   .hero h1 .accent { color: var(--primary); }
   .hero .subtitle { font-family: 'Noto Serif SC', serif; font-weight: 500; font-size: 22px; color: var(--ink-soft); margin-bottom: 24px; line-height: 1.5; }
-  .hero .lead { font-size: 15px; color: var(--ink); max-width: 920px; line-height: 1.85; }
+  .hero .lead { font-size: 14.5px; color: var(--ink); max-width: 980px; line-height: 1.85; }
   .hero .lead strong { color: var(--primary); font-weight: 700; }
   .hero .lead em { font-style: normal; background: linear-gradient(180deg, transparent 60%, var(--gold-soft) 60%); padding: 0 2px; }
 
   .meta-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 28px; }
   .meta-card { background: var(--cream); border: 1px solid var(--line); border-left: 4px solid var(--primary); padding: 14px 16px; }
   .meta-card .label { font-family: 'Fraunces', serif; font-style: italic; font-size: 12px; color: var(--gold); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; }
-  .meta-card .value { font-family: 'Noto Serif SC', serif; font-weight: 700; font-size: 15px; color: var(--ink); line-height: 1.4; }
+  .meta-card .value { font-family: 'Noto Serif SC', serif; font-weight: 700; font-size: 14.5px; color: var(--ink); line-height: 1.4; }
 
   /* 段落标题 */
   .section { margin-top: 56px; }
@@ -50,6 +50,13 @@
   .section-head .num { font-family: 'Fraunces', serif; font-style: italic; font-size: 36px; color: var(--primary); font-weight: 600; }
   .section-head h2 { font-family: 'Noto Serif SC', serif; font-weight: 900; font-size: 28px; color: var(--ink); }
   .section-head .en { font-family: 'Fraunces', serif; font-style: italic; font-size: 14px; color: var(--ink-soft); margin-left: auto; letter-spacing: 1px; }
+
+  /* 行业三角 banner */
+  .industry-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 24px; }
+  .ind-card { background: #fff; border: 1px solid var(--line); padding: 14px 16px; position: relative; }
+  .ind-card .ind-num { font-family: 'Noto Serif SC', serif; font-size: 26px; font-weight: 900; color: var(--primary); line-height: 1.1; }
+  .ind-card .ind-label { font-size: 11.5px; color: var(--ink-soft); margin-top: 4px; line-height: 1.45; }
+  .ind-card .ind-src { font-family: 'Fraunces', serif; font-style: italic; font-size: 10.5px; color: var(--gold); margin-top: 6px; }
 
   /* 段 2：三维度卡片 */
   .dim-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
@@ -84,7 +91,7 @@
 
   /* 段 4：营销组合 */
   .mkt-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  .mkt-card { padding: 22px; color: #fff; position: relative; min-height: 480px; display: flex; flex-direction: column; }
+  .mkt-card { padding: 22px; color: #fff; position: relative; min-height: 540px; display: flex; flex-direction: column; }
   .mkt-card.line1 { background: var(--green); }
   .mkt-card.line2 { background: var(--gold); }
   .mkt-card.line3 { background: var(--primary); border: 3px solid var(--gold); box-shadow: 0 0 0 6px rgba(184, 134, 11, 0.15); }
@@ -96,8 +103,10 @@
   .mkt-row .k { font-size: 11px; opacity: 0.7; letter-spacing: 1.5px; margin-bottom: 3px; font-weight: 700; }
   .mkt-row .v { font-size: 13px; line-height: 1.55; }
   .mkt-row .v.quote { font-family: 'Noto Serif SC', serif; font-style: italic; font-weight: 500; font-size: 14.5px; line-height: 1.5; }
-  .mkt-card .data-foot { margin-top: auto; padding-top: 14px; border-top: 1px dashed rgba(255,255,255,0.35); font-size: 11.5px; line-height: 1.55; opacity: 0.92; }
+  .mkt-card .data-foot { margin-top: auto; padding-top: 14px; border-top: 1px dashed rgba(255,255,255,0.35); font-size: 11.5px; line-height: 1.6; opacity: 0.92; }
   .mkt-card .data-foot strong { font-weight: 700; }
+  .triple-pill { display:flex; gap: 6px; margin: 6px 0 12px; flex-wrap: wrap; }
+  .triple-pill span { background: rgba(255,255,255,0.18); padding: 3px 9px; border-radius: 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.5px; }
 
   /* 段 5：矩阵表 */
   .matrix-wrap { background: #fff; border: 1px solid var(--line); overflow: hidden; }
@@ -114,6 +123,7 @@
   table.matrix .sku-name { font-family: 'Noto Serif SC', serif; font-weight: 700; font-size: 13.5px; color: var(--ink); }
   table.matrix .anchor { font-size: 11px; color: var(--primary); margin-top: 4px; line-height: 1.45; }
   table.matrix .anchor::before { content: '⌖ '; }
+  table.matrix .anchor.aux { color: var(--ink-soft); }
 
   /* 段 6：避坑 */
   .pit-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
@@ -137,7 +147,7 @@
   <div class="topbar">
     <div class="brand">YINSHAN OATMEAL · STRATEGY BRIEF</div>
     <div class="meta-right">
-      <span>Vol. 01 / 26H2</span>
+      <span>Vol. 02 / 26H2</span>
       <span>Editorial Issue</span>
       <span>Confidential</span>
     </div>
@@ -145,22 +155,46 @@
 
   <!-- 段 1：HERO -->
   <section class="hero">
-    <div class="kicker">Brand × Category Strategy / 26 H2</div>
+    <div class="kicker">Brand × Category Strategy / 26 H2 · Updated</div>
     <h1>阴山优麦 · <span class="accent">拓品参考</span></h1>
-    <div class="subtitle">把"黄金产区裸燕麦"做成一条<br>从早餐到送父母的"全谷物长线"</div>
+    <div class="subtitle">"中国唯一以纯燕为主的 TOP 品牌"<br>把裸燕麦做成<em>体重 · 血糖 · 肠道</em>三轨健康基底</div>
     <p class="lead">
-      25Q3+Q4 视频号小店食饮大盘 60.4 亿，<strong>「即食方便」31642w GMV</strong>、<strong>「礼盒送礼」23181w</strong>、<strong>「健身/秋冬进补」27680w</strong> 三组场景关键词共同跑出。
-      早餐冲调赛道由 <em>永和原味豆浆粉 Q4 单品 1271w</em>、农道好物 21 天自律豆浆 Q3 554w 领跑；代餐赛道由羽衣甘蓝粉 2142w、五黑粉 573w 接力；
-      进补送父母线由 <em>蒙牛悠瑞中老年奶粉 1258w → 960w</em>、九华山九蒸九晒黄精 1939w 撑盘。
-      阴山优麦应以"裸燕麦黄金产区"做基底不变量，沿 <strong>口味 × 场景 × 形态</strong> 三维拓展，把现有 2.5kg 燕麦片的"原料标签"升级为"全谷物心智矩阵"，
-      重点押下 <strong>「中老年送父母」</strong> 这条增量曲线。
+      行业基线给出三组确定性信号：① 中国早餐燕麦市场 <strong>2024 年 101.34 亿，14 年 CAGR 9.13%</strong>，人均消费 0.2kg 仅为日韩港的 1/3-1/4，<em>结构性增量明确</em>；
+      ② 抖音冲饮麦片 <strong>25 年 23.51 亿、同比 +26%</strong>，其中<strong>纯燕麦片 2.71 亿、同比 +41.82%</strong>，是行业增速最高的子赛道；
+      ③ 阴山优麦在抖音整体排名 <strong>第 1（6.17 亿 / 占 26.39%）</strong>，是 TOP10 中<strong>唯一以纯燕为主</strong>的品牌。
+      与此同时，视频号小店 25Q3+Q4 大盘 <strong>60.4 亿</strong> 上，「即食方便」31506w、「健身」13831w、「秋冬进补」3849w 三类场景给燕麦留足落点。
+      阴山优麦应以"裸燕麦黄金产区"做基底不变量，沿 <strong>口味 × 场景 × 形态</strong> 三维拓展，把<em>体重控制 / 血糖控制 / 肠道消化</em>三大中老年自用场景做成 26H2 的主增长曲线。
     </p>
 
     <div class="meta-row">
-      <div class="meta-card"><div class="label">RAW · 基底原料</div><div class="value">内蒙古阴山黄金产区<br>有机裸燕麦</div></div>
-      <div class="meta-card"><div class="label">SKU · 现有产品</div><div class="value">2495g–5100g 大粒燕麦片<br>客单 99.9–199.9</div></div>
+      <div class="meta-card"><div class="label">RAW · 基底原料</div><div class="value">内蒙古阴山黄金产区<br>有机裸燕麦（产业占 70%）</div></div>
+      <div class="meta-card"><div class="label">SKU · 现有产品</div><div class="value">2495g–5100g 大粒燕麦片<br>客单 99.9–199.9 中端</div></div>
       <div class="meta-card"><div class="label">LABEL · 核心标签</div><div class="value">有机·低 GI·高纤·高蛋白<br>全谷物·多微量元素</div></div>
-      <div class="meta-card"><div class="label">WINDOW · 机会窗口</div><div class="value">26H2：自律早餐 + 秋冬进补<br>+ 中老年送礼三窗口叠加</div></div>
+      <div class="meta-card"><div class="label">WINDOW · 机会窗口</div><div class="value">中老年自用三场景：<br>控重·控糖·肠道</div></div>
+    </div>
+
+    <!-- 行业 4 个 stat -->
+    <div class="industry-row">
+      <div class="ind-card">
+        <div class="ind-num">101.34亿</div>
+        <div class="ind-label">中国早餐燕麦市场 2024 体量 / 14 年 CAGR 9.13%</div>
+        <div class="ind-src">SOURCE · 燕麦行业基线 · 欧睿国际</div>
+      </div>
+      <div class="ind-card">
+        <div class="ind-num">+41.82%</div>
+        <div class="ind-label">抖音纯燕麦片 25 年增速（行业最高的子赛道）</div>
+        <div class="ind-src">SOURCE · 燕麦行业基线 · 抖音冲饮麦片</div>
+      </div>
+      <div class="ind-card">
+        <div class="ind-num">26.39%</div>
+        <div class="ind-label">阴山优麦抖音冲饮麦片市占率（6.17 亿 · 第 1 名）</div>
+        <div class="ind-src">SOURCE · 燕麦行业基线 · 25 年</div>
+      </div>
+      <div class="ind-card">
+        <div class="ind-num">0.2kg</div>
+        <div class="ind-label">中国人均年消费量 vs 日韩 0.6 / 港 0.9 · 渗透早期</div>
+        <div class="ind-src">SOURCE · 燕麦行业基线 · 欧睿国际</div>
+      </div>
     </div>
   </section>
 
@@ -176,55 +210,55 @@
       <!-- 口味 -->
       <div class="dim-card flavor">
         <div class="dim-icon">— Flavor Axis 01</div>
-        <h3>口味维度<br>原味基底 → 复合心智</h3>
+        <h3>口味维度<br>原味基底 → 三轨功能口味</h3>
         <div class="block">
           <div class="block-title">主轴 · 基底口味</div>
-          <div class="block-body">裸燕麦天然<strong>清香谷物味</strong>，对位 Q4 早餐冲调赛道核心爆款形态（南方黑芝麻糊 857w / 永和原味豆浆粉 1271w 均走"原味+谷物香"路线）。</div>
+          <div class="block-body">裸燕麦天然<strong>清香谷物味</strong>，与天猫"纯燕麦片占比 21.96% / 同比 +4.9%"的增长趋势同向；对位 Q4 早餐冲调爆款南方黑芝麻糊 857w / 永和原味豆浆粉 1271w 走"原味+谷物香"。</div>
         </div>
         <div class="block">
           <div class="block-title">升级方向 · 差异化</div>
-          <div class="block-body">Q4 报告里 <strong>"黑芝麻 6351w / 黑豆 2346w / 山药 3172w"</strong> 跨品类联动验证，五黑/黄精配方是冬季冲调赛道的稳定增量；同时 Q3 椰香（西小豆椰香咖喱 526w）+ Q4 椰香 932w 是年轻人口味出口。</div>
+          <div class="block-body">天猫数据显示<strong>"营养复合麦片同比 +2.7%、水果麦片同比 -4.9%"</strong>，复合营养正在替代果干甜度；抖音<strong>营养复合谷物 19.89 亿/85.14% /+29%</strong> 验证复合赛道是增量主线。燕麦+黑芝麻/黄精/山药复合配方是最优叠加。</div>
         </div>
         <div class="block">
           <div class="block-title">节令/客群定向</div>
-          <div class="block-body">中老年送父母线：押"五黑+黄精+燕麦"复合养生口味（对位 Q4 黄精五黑膏 478w / 喜纯黄精五黑膏 425w）。</div>
+          <div class="block-body">中老年自用线：押"五黑+黄精+燕麦"复合养生口味 + 桂圆山药煲粥口味（对位 Q4 黄精五黑膏 478w / Q3 铁棍山药粉 431w）。</div>
         </div>
         <div class="tags">
           <span class="tag hot">五黑燕麦</span>
           <span class="tag hot">黄精燕麦</span>
-          <span class="tag">原味谷物</span>
+          <span class="tag hot">桂圆山药燕麦</span>
+          <span class="tag">原味全谷物</span>
           <span class="tag">藜麦坚果</span>
-          <span class="tag">椰香烘焙</span>
+          <span class="tag">咸燕麦粥</span>
           <span class="tag">奶香拿铁</span>
-          <span class="tag">桂圆红枣</span>
-          <span class="tag">山药枸杞</span>
+          <span class="tag">椰香烘焙</span>
         </div>
       </div>
 
       <!-- 场景 -->
       <div class="dim-card scene">
         <div class="dim-icon">— Scene Axis 02</div>
-        <h3>场景维度<br>自律早餐 → 礼盒送礼</h3>
+        <h3>场景维度<br>自律早餐 → 中老年三大健康场景</h3>
         <div class="block">
           <div class="block-title">主轴 · 基底场景</div>
-          <div class="block-body">燕麦片 = <strong>「早餐」14160w</strong> + <strong>「健身」13831w</strong> 双场景天然落点。永和豆浆粉 Q4 单品 1271w（早餐+健身双标签）是燕麦冲调可对标的 Top1。</div>
+          <div class="block-body">燕麦官方核心三功效 = <strong>减肥（精致妈妈/都市白领）/ 控糖（三高群体）/ 肠道消化（都市银发、小镇中老年）</strong>，三轨人群可分别对应早餐、代餐、煲粥三场景。</div>
         </div>
         <div class="block">
           <div class="block-title">升级方向 · 差异化</div>
-          <div class="block-body">Q4 <strong>「即食方便」31642w</strong>、<strong>「秋冬进补」3849w</strong>、<strong>「礼盒送礼」23181w</strong> 三大增量场景未被燕麦类充分占领。叮叮藜麦鸡排 532w（低GI健身早餐）验证"低GI+早餐"组合心智的高ROI。</div>
+          <div class="block-body">视频号 Q4 <strong>「即食方便」31506w / 464 SKU</strong> 是第一增量场景；叮叮藜麦鸡排 <strong>532w</strong>（低GI+健身+早餐三标签复合）是燕麦应对位的 ROI 标杆。</div>
         </div>
         <div class="block">
           <div class="block-title">节令/客群定向</div>
-          <div class="block-body">中老年送父母线：押"秋冬进补礼盒"场景，对位喜纯黄精五黑膏礼盒 425w（秋冬进补+礼盒送礼双标签）的成功路径。</div>
+          <div class="block-body">中老年自用：3 月/9 月/10 月为抖音冲饮麦片旺季（轻食健身 + 热冲季），秋冬煲粥 + 春季减脂 + 全年控糖三波节令。</div>
         </div>
         <div class="tags">
-          <span class="tag hot">中老年送父母礼盒</span>
-          <span class="tag hot">低GI控糖早餐</span>
+          <span class="tag hot">中老年控重早餐</span>
+          <span class="tag hot">中老年控糖代餐</span>
+          <span class="tag hot">中老年肠道煲粥</span>
           <span class="tag">健身代餐</span>
-          <span class="tag">一人即食</span>
           <span class="tag">妈妈群辅食</span>
-          <span class="tag">秋冬煲粥进补</span>
-          <span class="tag">户外能量补给</span>
+          <span class="tag">一人即食</span>
+          <span class="tag">下午茶</span>
           <span class="tag">家庭囤货</span>
         </div>
       </div>
@@ -232,28 +266,28 @@
       <!-- 形态 -->
       <div class="dim-card form">
         <div class="dim-icon">— Form Axis 03</div>
-        <h3>形态维度<br>大袋燕麦片 → 即食小条</h3>
+        <h3>形态维度<br>大袋燕麦片 → 即食小条+冲调粉</h3>
         <div class="block">
           <div class="block-title">主轴 · 基底形态</div>
-          <div class="block-body">现有大袋装（2495–5100g）走"家庭囤货+原料党"心智，是品牌信任锚，但客单天花板已显。</div>
+          <div class="block-body">现有大袋（2495–5100g）+ 99.9–199.9 客单，是品牌信任锚但已触客单天花板；行业基线显示"水果麦片下行、纯燕麦片+营养复合双升"，需要拓出冲调+功能形态承接增量。</div>
         </div>
         <div class="block">
           <div class="block-title">升级方向 · 差异化</div>
-          <div class="block-body">Q4 <strong>「即食方便」31642w GMV / 464 SKU</strong> 是最大形态机会。袅烟阁五黑粉 325w（25g×10 小条装）/ 张宝山非遗山药粉 346w（罐装代餐粉）/ 永和豆浆粉小条装 1271w，三种形态都跑通 — 燕麦完全可承接。</div>
+          <div class="block-body">视频号 Q4 <strong>「即食方便」31506w / 464 SKU</strong> 是最大形态机会。袅烟阁五黑粉 325w（25g×10 条）/ 张宝山非遗山药粉 346w（罐装）/ 永和豆浆粉 1271w（独立小条）三种形态全部跑通，燕麦完全可承接。</div>
         </div>
         <div class="block">
           <div class="block-title">节令/客群定向</div>
-          <div class="block-body">中老年送父母线：押"易冲调即食粉+独立小条+礼盒装"，对位蒙牛悠瑞中老年奶粉 1258w 形态结构（罐装+礼盒+月用量）。</div>
+          <div class="block-body">中老年自用：押"易冲调即食粉 + 独立小条 + 罐装月用量"组合，对位中老年奶粉/驼乳粉形态（Q3 蒙牛悠瑞中老年奶粉 1258w / Q4 优驼有机富硒低GI驼乳 735w）。</div>
         </div>
         <div class="tags">
-          <span class="tag hot">即食燕麦粉小条</span>
-          <span class="tag hot">中老年礼盒罐装</span>
+          <span class="tag hot">中老年独立小条冲调粉</span>
+          <span class="tag hot">罐装月用量代餐粉</span>
+          <span class="tag hot">煲粥包</span>
           <span class="tag">能量棒</span>
-          <span class="tag">燕麦奶 / 饮品</span>
-          <span class="tag">烘焙原料粉</span>
+          <span class="tag">燕麦奶饮品</span>
           <span class="tag">膏方礼盒</span>
-          <span class="tag">代餐杯/碗</span>
-          <span class="tag">儿童麦片小袋</span>
+          <span class="tag">烘焙原料粉</span>
+          <span class="tag">儿童麦片杯</span>
         </div>
       </div>
     </div>
@@ -264,47 +298,47 @@
     <div class="section-head">
       <span class="num">03</span>
       <h2>TOP 趋势 · 三张榜单</h2>
-      <span class="en">Ranked Insights from Q3·Q4 Baseline</span>
+      <span class="en">Ranked Insights · Industry + Q3·Q4 Baseline</span>
     </div>
 
     <div class="rank-grid">
       <!-- 口味榜 -->
       <div class="rank-card">
         <div class="rank-head"><h3>口味 TOP 8</h3><span class="en">FLAVOR</span></div>
-        <div class="rank-item"><span class="no">01</span><div class="body"><div class="kw">咸鲜 · 谷物原味</div><div class="src">对位 Q4 报告 · 永和经典原味豆浆粉 <span class="num">1271w</span> / 销 127616 <span class="tag-mini">早餐+健身</span></div></div></div>
-        <div class="rank-item"><span class="no">02</span><div class="body"><div class="kw">黑芝麻 / 五黑香</div><div class="src">对位 Q4 报告 · 南方黑芝麻糊 <span class="num">857w</span> / 黑芝麻原料跨 7 品类 <span class="num">6351w</span></div></div></div>
-        <div class="rank-item"><span class="no">03</span><div class="body"><div class="kw">黄精养生味</div><div class="src">对位 Q4 报告 · 途阳黄精五黑膏 <span class="num">478w</span> + 喜纯黄精五黑膏 <span class="num">425w</span></div></div></div>
-        <div class="rank-item"><span class="no">04</span><div class="body"><div class="kw">椰香 · 奶香</div><div class="src">对位 Q4 椰香口味 <span class="num">932w</span> / Q3 西小豆椰香咖喱 <span class="num">526w</span></div></div></div>
-        <div class="rank-item"><span class="no">05</span><div class="body"><div class="kw">枸杞 · 桂圆 · 红枣</div><div class="src">对位 Q4 枸杞原料 <span class="num">3085w</span> / Q3 固本堂红参玫瑰元气茶 <span class="num">851w</span></div></div></div>
-        <div class="rank-item"><span class="no">06</span><div class="body"><div class="kw">山药 · 铁棍山药</div><div class="src">对位 Q4 张宝山非遗山药粉 <span class="num">346w</span> / 山药原料 <span class="num">3172w</span></div></div></div>
-        <div class="rank-item"><span class="no">07</span><div class="body"><div class="kw">藜麦 · 多谷复合</div><div class="src">对位 Q3 三色藜麦 <span class="num">355w</span> / 中权七色糙米 <span class="num">351w</span></div></div></div>
-        <div class="rank-item"><span class="no">08</span><div class="body"><div class="kw">酸甜果味（草莓/蓝莓）</div><div class="src">对位 Q4 草莓原料 <span class="num">3084w</span> / 诺特兰德草莓味 <span class="num">682w</span></div></div></div>
+        <div class="rank-item"><span class="no">01</span><div class="body"><div class="kw">原味 / 谷物香</div><div class="src">对位行业基线 · 天猫纯燕麦片占比 <span class="num">21.96%</span>同比 +4.9% / Q4 永和原味豆浆粉 <span class="num">1271w</span></div></div></div>
+        <div class="rank-item"><span class="no">02</span><div class="body"><div class="kw">黑芝麻 / 五黑香</div><div class="src">对位 Q4 报告 · 南方黑芝麻糊 <span class="num">857w</span> / 袅烟阁五黑粉 <span class="num">325w</span> / 黑芝麻原料跨 7 品类 <span class="num">6351w</span></div></div></div>
+        <div class="rank-item"><span class="no">03</span><div class="body"><div class="kw">黄精养生味</div><div class="src">对位 Q4 报告 · 途阳黄精五黑膏 <span class="num">478w</span> + 喜纯黄精五黑膏礼盒 <span class="num">425w</span> + 神农金康九蒸九晒即食黄精 <span class="num">458w</span></div></div></div>
+        <div class="rank-item"><span class="no">04</span><div class="body"><div class="kw">山药 / 铁棍山药</div><div class="src">对位 Q3 张宝山铁棍山药粉 <span class="num">448w</span> + Q4 非遗山药粉 <span class="num">346w</span> / 山药原料跨 3 品类 <span class="num">3172w</span></div></div></div>
+        <div class="rank-item"><span class="no">05</span><div class="body"><div class="kw">藜麦 · 多谷复合</div><div class="src">对位行业 · 抖音营养复合谷物 <span class="num">19.89亿</span>/+29% / Q3 ANDEMISKI 三色藜麦 <span class="num">355w</span></div></div></div>
+        <div class="rank-item"><span class="no">06</span><div class="body"><div class="kw">枸杞 / 桂圆 / 红枣</div><div class="src">对位 Q4 枸杞原料 <span class="num">3085w</span> / Q3 固本堂红参玫瑰元气茶 <span class="num">851w</span></div></div></div>
+        <div class="rank-item"><span class="no">07</span><div class="body"><div class="kw">椰香 / 奶香</div><div class="src">对位 Q4 椰香口味 <span class="num">932w</span> / Q3 西小豆椰香咖喱 <span class="num">526w</span></div></div></div>
+        <div class="rank-item"><span class="no">08</span><div class="body"><div class="kw">水果（草莓/蓝莓）</div><div class="src">⚠ 行业基线 · 天猫水果麦片下行 -4.9%，慎押；只做小规格补充 SKU</div></div></div>
       </div>
 
       <!-- 场景榜 -->
       <div class="rank-card">
         <div class="rank-head"><h3>场景 TOP 8</h3><span class="en">SCENE</span></div>
-        <div class="rank-item"><span class="no">01</span><div class="body"><div class="kw">即食方便</div><div class="src">Q4 场景 <span class="num">31506w</span> / 464 SKU，第一大增量场景 <span class="tag-mini">必押</span></div></div></div>
-        <div class="rank-item"><span class="no">02</span><div class="body"><div class="kw">礼盒送礼</div><div class="src">Q4 场景 <span class="num">23181w</span> / 中秋+双11+年货三窗口叠加</div></div></div>
-        <div class="rank-item"><span class="no">03</span><div class="body"><div class="kw">早餐</div><div class="src">Q4 场景 <span class="num">14160w</span> / 永和豆浆粉 1271w + 农道豆浆 Q3 554w</div></div></div>
-        <div class="rank-item"><span class="no">04</span><div class="body"><div class="kw">健身代餐</div><div class="src">Q4 场景 <span class="num">13831w</span> / 叮叮藜麦鸡排 532w（低GI健身早餐）</div></div></div>
-        <div class="rank-item"><span class="no">05</span><div class="body"><div class="kw">秋冬进补</div><div class="src">Q4 报告 · 进补暖冬季 GMV <span class="num">3.38 亿</span> / 黄精+海参+驼奶三件套 <span class="num">1.37 亿</span></div></div></div>
-        <div class="rank-item"><span class="no">06</span><div class="body"><div class="kw">儿童 / 妈妈群</div><div class="src">对位 Q4 蒙牛一米八八儿童奶粉 <span class="num">960w</span> / 妙可蓝多儿童奶酪 <span class="num">403w</span></div></div></div>
-        <div class="rank-item"><span class="no">07</span><div class="body"><div class="kw">下午茶 / 一人食</div><div class="src">Q4 一人食+下午茶合计 <span class="num">798w</span>，年轻女性增量赛道</div></div></div>
-        <div class="rank-item"><span class="no">08</span><div class="body"><div class="kw">煲粥 / 煲汤</div><div class="src">Q3 煲汤场景 <span class="num">2683w</span> / 湘潭去芯莲子煲汤 460w</div></div></div>
+        <div class="rank-item"><span class="no">01</span><div class="body"><div class="kw">即食方便</div><div class="src">对位 Q4 视频号场景 <span class="num">31506w</span> / 464 SKU，第一大增量场景 <span class="tag-mini">必押</span></div></div></div>
+        <div class="rank-item"><span class="no">02</span><div class="body"><div class="kw">早餐冲调</div><div class="src">对位 Q4 场景 <span class="num">14160w</span> / 永和豆浆粉 1271w + Q3 农道 21 天自律豆浆 <span class="num">554w</span></div></div></div>
+        <div class="rank-item"><span class="no">03</span><div class="body"><div class="kw">健身代餐 / 低GI</div><div class="src">对位 Q4 场景 <span class="num">13831w</span> / 叮叮藜麦鸡排 <span class="num">532w</span>（低GI健身早餐）</div></div></div>
+        <div class="rank-item"><span class="no">04</span><div class="body"><div class="kw">中老年控糖</div><div class="src">对位 Q4 优驼有机富硒低GI驼乳 <span class="num">735w</span> + Q4 蒙牛小蛮腰脱脂奶粉 0蔗糖 <span class="num">487w</span></div></div></div>
+        <div class="rank-item"><span class="no">05</span><div class="body"><div class="kw">中老年肠道消化</div><div class="src">对位 Q3 华大营养益畅益生菌 <span class="num">429w</span> + Q4 万益蓝早B晚S益生菌 <span class="num">973w</span></div></div></div>
+        <div class="rank-item"><span class="no">06</span><div class="body"><div class="kw">煲粥煲汤进补</div><div class="src">对位 Q3 煲汤场景 <span class="num">2683w</span> + Q3 湘潭去芯莲子煲汤 <span class="num">460w</span> + Q4 秋冬进补 <span class="num">3849w</span></div></div></div>
+        <div class="rank-item"><span class="no">07</span><div class="body"><div class="kw">儿童 / 妈妈群</div><div class="src">对位 Q4 蒙牛一米八八儿童奶粉 <span class="num">960w</span> / 妙可蓝多儿童奶酪 <span class="num">403w</span></div></div></div>
+        <div class="rank-item"><span class="no">08</span><div class="body"><div class="kw">礼盒送礼</div><div class="src">Q4 场景 <span class="num">23181w</span>，但行业基线显示燕麦类礼盒心智弱，建议节令补充</div></div></div>
       </div>
 
       <!-- 形态榜 -->
       <div class="rank-card">
         <div class="rank-head"><h3>形态 TOP 8</h3><span class="en">FORM</span></div>
-        <div class="rank-item"><span class="no">01</span><div class="body"><div class="kw">独立小条冲调粉</div><div class="src">对位 Q4 袅烟阁五黑粉 25g×10 包 <span class="num">325w</span> + 永和豆浆粉小条 <span class="num">1271w</span></div></div></div>
-        <div class="rank-item"><span class="no">02</span><div class="body"><div class="kw">罐装代餐粉</div><div class="src">对位 Q4 张宝山非遗山药粉 600g×3 罐 <span class="num">346w</span> / Q3 铁棍山药粉 <span class="num">431w</span></div></div></div>
-        <div class="rank-item"><span class="no">03</span><div class="body"><div class="kw">膏方/即食膏礼盒</div><div class="src">对位 Q4 途阳黄精五黑膏 <span class="num">478w</span> / 喜纯黄精五黑膏 <span class="num">425w</span></div></div></div>
-        <div class="rank-item"><span class="no">04</span><div class="body"><div class="kw">罐装中老年奶粉/营养粉</div><div class="src">对位 Q4 蒙牛悠瑞中老年奶粉 <span class="num">1258w</span> / 优驼有机富硒低GI驼乳 <span class="num">735w</span></div></div></div>
-        <div class="rank-item"><span class="no">05</span><div class="body"><div class="kw">即食藜麦/燕麦预制餐</div><div class="src">对位 Q4 叮叮藜麦鸡排 <span class="num">532w</span> / 高蛋白低脂卖点 <span class="num">10796w</span></div></div></div>
-        <div class="rank-item"><span class="no">06</span><div class="body"><div class="kw">烘焙原料包</div><div class="src">对位 Q3 皇家小虎马苏里拉芝士碎 <span class="num">307w</span>（烘焙辅料赛道）</div></div></div>
-        <div class="rank-item"><span class="no">07</span><div class="body"><div class="kw">能量棒/坚果棒</div><div class="src">对位 Q4 善缘佳油栗仁即食 <span class="num">336w</span> / 即食方便 31506w</div></div></div>
-        <div class="rank-item"><span class="no">08</span><div class="body"><div class="kw">饮品（燕麦奶/谷物饮）</div><div class="src">对位 Q3 农道好物 21 天自律豆浆 <span class="num">554w</span> / 销 185300</div></div></div>
+        <div class="rank-item"><span class="no">01</span><div class="body"><div class="kw">独立小条冲调粉</div><div class="src">对位 Q4 袅烟阁五黑粉 25g×10 <span class="num">325w</span> + 永和豆浆粉小条 <span class="num">1271w</span> + 行业·抖音冲饮麦片 <span class="num">23.51亿</span></div></div></div>
+        <div class="rank-item"><span class="no">02</span><div class="body"><div class="kw">罐装代餐粉</div><div class="src">对位 Q4 张宝山非遗山药粉 600g×3 <span class="num">346w</span> + Q3 铁棍山药粉 <span class="num">431w</span></div></div></div>
+        <div class="rank-item"><span class="no">03</span><div class="body"><div class="kw">中老年罐装营养粉</div><div class="src">对位 Q3 蒙牛悠瑞中老年奶粉 <span class="num">1258w</span> / Q4 蒙牛一米八八中老年 <span class="num">960w</span></div></div></div>
+        <div class="rank-item"><span class="no">04</span><div class="body"><div class="kw">即食预制餐</div><div class="src">对位 Q4 叮叮藜麦鸡排 <span class="num">532w</span> / 高蛋白低脂卖点 <span class="num">10796w</span></div></div></div>
+        <div class="rank-item"><span class="no">05</span><div class="body"><div class="kw">膏方礼盒</div><div class="src">对位 Q4 喜纯黄精五黑膏礼盒 <span class="num">425w</span>（秋冬进补+礼盒双标签）</div></div></div>
+        <div class="rank-item"><span class="no">06</span><div class="body"><div class="kw">煲粥包</div><div class="src">对位 Q3 湘潭莲子煲汤 <span class="num">460w</span> / 煲汤场景 <span class="num">2683w</span></div></div></div>
+        <div class="rank-item"><span class="no">07</span><div class="body"><div class="kw">燕麦奶 / 谷物饮品</div><div class="src">对位 Q3 农道 21 天自律豆浆 <span class="num">554w</span> / 销 185300</div></div></div>
+        <div class="rank-item"><span class="no">08</span><div class="body"><div class="kw">能量棒 / 烘焙原料</div><div class="src">对位 Q4 善缘佳油栗仁即食 <span class="num">336w</span> / 即食方便 31506w</div></div></div>
       </div>
     </div>
   </section>
@@ -324,48 +358,53 @@
         <h3>有机·低GI·全谷物</h3>
         <div class="h-sub">健康成分线 · 控糖人群 × 健身族</div>
         <div class="mkt-row"><div class="k">核心心智</div><div class="v quote">"一袋装下一整片阴山产区的有机标签"</div></div>
-        <div class="mkt-row"><div class="k">话术词</div><div class="v">低GI · 高膳食纤维 · 0添加蔗糖 · 黄金产区有机认证 · 全谷物饱腹</div></div>
-        <div class="mkt-row"><div class="k">视觉锚</div><div class="v">阴山地貌实拍 + 燕麦原粒微距 + 有机认证印章</div></div>
-        <div class="mkt-row"><div class="k">触达策略</div><div class="v">健康博主直测血糖曲线 / 健身教练 7 天早餐 vlog / 营养师科普"低GI 谷物Top3"</div></div>
+        <div class="mkt-row"><div class="k">话术词</div><div class="v">低GI · 高膳食纤维 · 0添加蔗糖 · 黄金产区有机认证 · 全谷物饱腹 · β-葡聚糖</div></div>
+        <div class="mkt-row"><div class="k">视觉锚</div><div class="v">阴山地貌实拍 + 燕麦原粒微距 + 有机认证印章 + 血糖曲线对比图</div></div>
+        <div class="mkt-row"><div class="k">触达策略</div><div class="v">健康博主直测血糖曲线 / 营养师"低GI 谷物Top3"科普 / 健身教练 7 天早餐 vlog</div></div>
         <div class="mkt-row"><div class="k">组合品</div><div class="v">即食小条粉 + 藜麦燕麦预制餐 + 燕麦奶</div></div>
-        <div class="mkt-row"><div class="k">时机</div><div class="v">9 月开学季 / 1 月新年自律季 / 3 月春季减脂季</div></div>
+        <div class="mkt-row"><div class="k">时机</div><div class="v">3 月减脂季（行业旺季）/ 9-10 月热冲季 / 1 月新年自律</div></div>
         <div class="data-foot">
-          <strong>趋势数据支撑：</strong>Q4 健身场景 13831w + 高蛋白低脂卖点 10796w；叮叮藜麦鸡排（低GI健身早餐）<strong>532w</strong>、五个女博士虾青素 <strong>1255w</strong> 验证"功能+成分"心智。<br>
-          <strong>原料承接：</strong>裸燕麦天然低 GI + 高 β-葡聚糖纤维，是"低GI早餐"赛道里唯一能同时打"全谷物原粒"和"有机认证"的基底。
+          <strong>趋势数据支撑：</strong>抖音冲饮麦片 25 年 23.51 亿/+26%，<strong>3 月+9 月+10 月</strong>是三大旺季；视频号 Q4 健身场景 <strong>13831w</strong> + 高蛋白低脂卖点 <strong>10796w</strong>；叮叮藜麦鸡排 <strong>532w</strong>。<br>
+          <strong>原料承接：</strong>裸燕麦天然低 GI + β-葡聚糖 + 黄金产区有机三标签捆绑，是燕麦相对豆浆/驼奶/脱脂奶粉的核心结构性差异。
         </div>
       </div>
 
       <!-- 线2：节令送礼 -->
       <div class="mkt-card line2">
         <div class="mkt-tag">— LINE 02 / GIFTING</div>
-        <h3>秋冬进补·年货礼盒</h3>
-        <div class="h-sub">节令送礼线 · 中秋 → 双11 → 年货三窗口</div>
+        <h3>秋冬进补·节令复合</h3>
+        <div class="h-sub">节令复合线 · 立冬→双12→年货三窗口</div>
         <div class="mkt-row"><div class="k">核心心智</div><div class="v quote">"把一袋燕麦，装进一份冬日体面里"</div></div>
-        <div class="mkt-row"><div class="k">话术词</div><div class="v">秋冬进补 · 节令限定 · 体面送礼 · 地理标志 · 古法烘焙</div></div>
+        <div class="mkt-row"><div class="k">话术词</div><div class="v">秋冬进补 · 节令限定 · 地理标志 · 古法烘焙 · 月用量礼盒</div></div>
         <div class="mkt-row"><div class="k">视觉锚</div><div class="v">暖橙礼盒 + 阴山产区古麦图腾 + 节气海报排版</div></div>
-        <div class="mkt-row"><div class="k">触达策略</div><div class="v">主题日历绑「立冬养生周」「冬至膏方季」「双12年货节」；老字号联名 + 节气海报矩阵</div></div>
-        <div class="mkt-row"><div class="k">组合品</div><div class="v">燕麦黄精五黑膏礼盒 + 燕麦核桃枸杞煲粥包</div></div>
+        <div class="mkt-row"><div class="k">触达策略</div><div class="v">绑「立冬养生周」「冬至膏方季」「双12年货节」；节气海报矩阵 + 月用量盒装即礼盒</div></div>
+        <div class="mkt-row"><div class="k">组合品</div><div class="v">燕麦黄精五黑膏（30 条月用礼盒） + 燕麦核桃枸杞煲粥包</div></div>
         <div class="mkt-row"><div class="k">时机</div><div class="v">10 月双11预售 / 11 月立冬 / 12 月冬至年货</div></div>
         <div class="data-foot">
-          <strong>趋势数据支撑：</strong>Q4 礼盒送礼场景 <strong>23181w</strong>、秋冬进补 3849w；进补暖冬季黄精+膏方 <strong>4776w/41 SKU</strong>、喜纯黄精五黑膏礼盒 <strong>425w</strong>（秋冬进补+礼盒双标签）。<br>
-          <strong>原料承接：</strong>裸燕麦健脾补气食养属性可对接膏方/煲粥心智，"内蒙阴山黄金产区"地理标志卖点对位 Q4 地理标志卖点 12690w。
+          <strong>趋势数据支撑：</strong>Q4 礼盒送礼场景 <strong>23181w</strong>、秋冬进补 3849w；进补暖冬季黄精+膏方 <strong>4776w/41 SKU</strong>；喜纯黄精五黑膏礼盒 <strong>425w</strong>（秋冬进补+礼盒双标签）。<br>
+          <strong>原料承接：</strong>裸燕麦"健脾补气"食养属性对接膏方/煲粥心智，"内蒙阴山黄金产区"地理标志卖点对位 Q4 地理标志卖点 <strong>12690w</strong>。
         </div>
       </div>
 
-      <!-- 线3：中老年送父母 -->
+      <!-- 线3：中老年三场景 -->
       <div class="mkt-card line3">
-        <div class="mkt-tag">— LINE 03 / FILIAL</div>
-        <h3>中老年送父母</h3>
-        <div class="h-sub">客户特别诉求专线 · 易冲调 × 低GI × 体面礼盒</div>
-        <div class="mkt-row"><div class="k">核心心智</div><div class="v quote">"父母最该喝的那杯燕麦，<br>是有机的、低 GI 的、能直接冲的"</div></div>
-        <div class="mkt-row"><div class="k">话术词</div><div class="v">爸妈早餐 · 易吞咽 · 控糖友好 · 阴山有机 · 一勺一杯 · 30 天月用礼盒</div></div>
-        <div class="mkt-row"><div class="k">视觉锚</div><div class="v">爸妈手部细节 + 米黄色冲调画面 + 月度礼盒 GIF / 慢镜头</div></div>
-        <div class="mkt-row"><div class="k">触达策略</div><div class="v">"给爸妈试喝一周"系列短视频 / 银发营养师背书 / 子女视角种草 + 中老年广场直播</div></div>
-        <div class="mkt-row"><div class="k">组合品</div><div class="v">燕麦黄精五黑代餐粉（独立小条 30 条/盒） + 礼盒罐装 + 月用量套装</div></div>
-        <div class="mkt-row"><div class="k">时机</div><div class="v">9 月中秋 / 10 月重阳 / 12 月冬至 / 春节</div></div>
+        <div class="mkt-tag">— LINE 03 / SILVER WELLNESS</div>
+        <h3>中老年三场景</h3>
+        <div class="h-sub">客户特别诉求专线 · 体重 × 血糖 × 肠道</div>
+        <div class="triple-pill">
+          <span>① 体重控制</span>
+          <span>② 血糖控制</span>
+          <span>③ 肠道消化</span>
+        </div>
+        <div class="mkt-row"><div class="k">核心心智</div><div class="v quote">"50+ 的早餐，<br>一勺燕麦顶三件事"</div></div>
+        <div class="mkt-row"><div class="k">话术词</div><div class="v">高饱腹控重 · 低GI控糖 · β-葡聚糖护肠 · 易冲调 · 一勺一杯 · 30 天月用</div></div>
+        <div class="mkt-row"><div class="k">视觉锚</div><div class="v">中老年手部细节 + 米黄冲调画面 + 三色标签视觉系统（橙=控重 / 绿=控糖 / 金=肠道）</div></div>
+        <div class="mkt-row"><div class="k">触达策略</div><div class="v">"50+ 早餐 21 天"系列短视频 / 三甲医生背书低GI / 银发广场直播 / 慢病科普号联名</div></div>
+        <div class="mkt-row"><div class="k">组合品</div><div class="v">控重款：燕麦+藜麦轻代餐粉 / 控糖款：燕麦+桑叶+苦荞低GI粉 / 肠道款：燕麦+益生菌+亚麻籽粉</div></div>
+        <div class="mkt-row"><div class="k">时机</div><div class="v">3 月春季减脂 / 9-10 月秋季养生 / 11-12 月慢病管理周</div></div>
         <div class="data-foot">
-          <strong>趋势数据支撑：</strong>对位 Q3 蒙牛悠瑞骨力金装中老年奶粉 <strong>1258w</strong> + Q4 蒙牛一米八八中老年线 <strong>960w</strong> + 优驼有机富硒低GI驼乳 <strong>735w</strong> + 黄精五黑膏礼盒 <strong>425w</strong> + 九华山九蒸九晒黄精 <strong>1939w</strong> 五大爆款。<br>
-          <strong>原料承接：</strong>裸燕麦"有机+低GI+高膳食纤维+多微量元素"标签与中老年人血糖管理/肠道健康/补微量元素高度契合；月用量盒装结构直接复刻奶粉/驼奶礼盒形态。
+          <strong>趋势数据支撑：</strong>燕麦行业基线官方功效定义即 <strong>"减肥（精致妈妈/都市白领）· 控血糖（三高群体）· 肠道消化（都市银发/小镇中老年）"</strong>三轨；视频号对位 Q3 蒙牛悠瑞中老年奶粉 <strong>1258w</strong> + Q4 优驼有机富硒低GI驼乳 <strong>735w</strong> + Q4 万益蓝早B晚S益生菌 <strong>973w</strong> + Q4 华大益畅益生菌 <strong>429w</strong>。<br>
+          <strong>原料承接：</strong>裸燕麦"有机+低GI+高膳食纤维+多微量元素"四标签<strong>同时</strong>命中三轨人群健康刚需，是燕麦在中老年赛道唯一具备"一物三吃"心智的基底。
         </div>
       </div>
     </div>
@@ -383,12 +422,12 @@
       <table class="matrix">
         <thead>
           <tr>
-            <th style="width:8%">优先级</th>
+            <th style="width:7%">优先级</th>
             <th style="width:18%">拓展单品</th>
             <th style="width:9%">形态</th>
             <th style="width:12%">核心场景</th>
             <th style="width:11%">客群</th>
-            <th style="width:27%">差异化卖点 / 对位锚点</th>
+            <th style="width:28%">差异化卖点 / 对位锚点</th>
             <th style="width:15%">上市节奏</th>
           </tr>
         </thead>
@@ -396,89 +435,106 @@
           <tr class="p0">
             <td>P0</td>
             <td>
-              <div class="sku-name">阴山燕麦·黄精五黑月用礼盒</div>
-              <div style="font-size:11.5px;color:var(--ink-soft);margin-top:4px;">25g×30 条 / 罐装+礼盒双形态</div>
+              <div class="sku-name">阴山燕麦·控糖低GI黑麦冲调粉</div>
+              <div style="font-size:11.5px;color:var(--ink-soft);margin-top:4px;">25g×30 条独立装 / 月用量盒</div>
             </td>
-            <td>即食冲调粉 + 罐装礼盒</td>
-            <td>中老年送父母 / 秋冬进补</td>
-            <td>子女送礼 / 60+ 父母</td>
+            <td>独立小条冲调粉</td>
+            <td>中老年血糖控制 + 早餐</td>
+            <td>50-65 三高人群 / 控糖人群</td>
             <td>
-              "阴山有机燕麦 + 九蒸九晒黄精 + 五黑"三料融合，低 GI 控糖 + 易吞咽
-              <div class="anchor">对位 Q4 报告 · 蒙牛悠瑞中老年奶粉 <strong>1258w</strong> + 喜纯黄精五黑膏礼盒 <strong>425w</strong> + 优驼低GI驼乳 <strong>735w</strong></div>
+              裸燕麦 + 黑麦 + 桑叶提取，0蔗糖 + 低GI + β-葡聚糖三组数字标签
+              <div class="anchor">对位 Q4 报告 · 优驼有机富硒低GI驼乳 <strong>735w</strong> + Q4 永和原味豆浆粉 <strong>1271w</strong></div>
+              <div class="anchor aux">行业承接 · 抖音纯燕麦片 +41.82%（行业最高增速子赛道）</div>
             </td>
-            <td>26.09 中秋首发<br>26.10 重阳放量</td>
+            <td>26.08 测款<br>26.09 抖音热冲季放量</td>
           </tr>
           <tr class="p0">
             <td>P0</td>
             <td>
-              <div class="sku-name">阴山燕麦·原味自律豆浆代餐粉</div>
+              <div class="sku-name">阴山燕麦·肠道益生菌煲粥包</div>
+              <div style="font-size:11.5px;color:var(--ink-soft);margin-top:4px;">50g×15 包月用 / 含益生菌+亚麻籽</div>
+            </td>
+            <td>谷物煲粥包</td>
+            <td>中老年肠道消化 + 煲粥</td>
+            <td>50+ 都市银发 / 小镇中老年</td>
+            <td>
+              燕麦β-葡聚糖+益生菌+亚麻籽木酚素三重协同，便秘/慢消化场景刚需
+              <div class="anchor">对位 Q4 报告 · 万益蓝早B晚S益生菌 <strong>973w</strong> + Q3 华大益畅益生菌 <strong>429w</strong></div>
+              <div class="anchor aux">行业承接 · 行业基线官方功效"肠道消化-都市银发/小镇中老年"</div>
+            </td>
+            <td>26.10 立冬上市<br>26.11 立冬养生周大推</td>
+          </tr>
+          <tr class="p1">
+            <td>P1</td>
+            <td>
+              <div class="sku-name">阴山燕麦·控重藜麦代餐粉</div>
               <div style="font-size:11.5px;color:var(--ink-soft);margin-top:4px;">25g×21 条 / 21 天自律装</div>
             </td>
             <td>独立小条冲调粉</td>
-            <td>早餐 + 健身代餐</td>
-            <td>25-35 女性 / 健身族</td>
+            <td>早餐 + 健身代餐 + 中老年控重</td>
+            <td>25-40 女性 / 50+ 控重人群</td>
             <td>
-              0 添加蔗糖 + 燕麦β-葡聚糖饱腹 + 黄金产区有机标签，对标豆浆粉但走"裸燕麦"差异化
-              <div class="anchor">对位 Q4 报告 · 永和经典原味豆浆粉 <strong>1271w</strong> + Q3 农道好物 21 天自律豆浆 <strong>554w</strong></div>
+              燕麦+藜麦双基底，0添加蔗糖+高饱腹+β-葡聚糖
+              <div class="anchor">对位 Q4 报告 · 叮叮藜麦鸡排（低GI健身早餐）<strong>532w</strong> + Q3 农道 21 天自律豆浆 <strong>554w</strong></div>
             </td>
-            <td>26.08 测款<br>26.09 开学季正式</td>
+            <td>26.07 上线<br>26.09 开学+轻食季</td>
           </tr>
           <tr class="p1">
             <td>P1</td>
             <td>
-              <div class="sku-name">阴山燕麦·低GI藜麦预制鸡排饭</div>
-              <div style="font-size:11.5px;color:var(--ink-soft);margin-top:4px;">200g×6 袋 健身餐</div>
+              <div class="sku-name">阴山燕麦·黄精五黑膏方礼盒</div>
+              <div style="font-size:11.5px;color:var(--ink-soft);margin-top:4px;">即食膏 30 袋月用 / 礼盒装</div>
             </td>
-            <td>即食预制餐</td>
-            <td>健身 + 一人食</td>
-            <td>健身族 / 上班族</td>
+            <td>膏方/即食膏礼盒</td>
+            <td>秋冬进补 + 节令送礼</td>
+            <td>35-55 妈妈群 / 节令送礼</td>
             <td>
-              全谷物燕麦+藜麦双基底，高蛋白低脂 + 低 GI 控糖早餐
-              <div class="anchor">对位 Q4 报告 · 叮叮懒人菜藜麦鸡排 <strong>532w</strong>（低GI健身早餐）</div>
+              燕麦+九蒸九晒黄精+五黑复合养生，月用量装即礼盒结构
+              <div class="anchor">对位 Q4 报告 · 喜纯黄精五黑膏礼盒 <strong>425w</strong> + 途阳黄精五黑膏 <strong>478w</strong></div>
             </td>
-            <td>26.10 双11 预售</td>
+            <td>26.09 中秋首发<br>26.10-12 节令放量</td>
           </tr>
-          <tr class="p1">
-            <td>P1</td>
+          <tr class="p2">
+            <td>P2</td>
             <td>
               <div class="sku-name">阴山燕麦奶·原味 / 厚乳</div>
-              <div style="font-size:11.5px;color:var(--ink-soft);margin-top:4px;">250ml×24 盒 即饮装</div>
+              <div style="font-size:11.5px;color:var(--ink-soft);margin-top:4px;">250ml×24 即饮装</div>
             </td>
             <td>植物饮品</td>
             <td>早餐 + 下午茶</td>
             <td>25-35 女性 / 控糖人群</td>
             <td>
-              0 蔗糖 + 阴山有机基底 + 厚乳口感版型，走年轻女性"轻乳植饮"路线
-              <div class="anchor">对位 Q3 报告 · 农道好物 21 天自律豆浆 <strong>554w</strong> + Q4 田野说果蔬汁 <strong>316w</strong></div>
+              0蔗糖 + 阴山有机基底，承接"营养复合"心智
+              <div class="anchor">对位 Q3 报告 · 农道 21 天自律豆浆 <strong>554w</strong> + Q4 田野说果蔬汁 <strong>316w</strong></div>
             </td>
             <td>26.07 上线<br>26.08-10 暑期推</td>
           </tr>
           <tr class="p2">
             <td>P2</td>
             <td>
-              <div class="sku-name">阴山燕麦·黄精煲粥包</div>
-              <div style="font-size:11.5px;color:var(--ink-soft);margin-top:4px;">50g×10 袋 一袋一锅</div>
+              <div class="sku-name">阴山燕麦·桂圆山药煲粥包</div>
+              <div style="font-size:11.5px;color:var(--ink-soft);margin-top:4px;">60g×10 袋一袋一锅</div>
             </td>
             <td>谷物煲粥包</td>
-            <td>秋冬进补 + 煲汤煲粥</td>
-            <td>妈妈群 / 35-50 主妇</td>
+            <td>秋冬进补 + 煲粥</td>
+            <td>35-50 主妇 / 中老年自用</td>
             <td>
-              阴山燕麦 + 九华山黄精 + 莲子核桃即冲即煮，承接"秋膳煲汤"心智
-              <div class="anchor">对位 Q3 报告 · 湘潭去芯莲子煲汤 <strong>460w</strong> + 九华山九蒸九晒黄精 <strong>1939w</strong></div>
+              燕麦+铁棍山药+桂圆莲子，承接"秋膳煲汤"心智
+              <div class="anchor">对位 Q3 报告 · 张宝山铁棍山药粉 <strong>448w</strong> + 湘潭去芯莲子煲汤 <strong>460w</strong></div>
             </td>
             <td>26.10 立冬上市</td>
           </tr>
-          <tr class="p2">
-            <td>P2</td>
+          <tr class="p3">
+            <td>P3</td>
             <td>
               <div class="sku-name">阴山燕麦·儿童成长麦片杯</div>
-              <div style="font-size:11.5px;color:var(--ink-soft);margin-top:4px;">35g×12 杯 早餐麦片</div>
+              <div style="font-size:11.5px;color:var(--ink-soft);margin-top:4px;">35g×12 杯即食</div>
             </td>
             <td>即食麦片杯</td>
             <td>儿童早餐 + 妈妈群辅食</td>
             <td>3-12 岁妈妈群</td>
             <td>
-              有机裸燕麦 + 五谷+冻干水果，承接"儿童营养+全谷物"心智
+              有机裸燕麦 + 五谷 + 冻干水果，承接"儿童营养+全谷物"
               <div class="anchor">对位 Q4 报告 · 蒙牛一米八八儿童奶粉 <strong>960w</strong> + 妙可蓝多儿童奶酪 <strong>403w</strong></div>
             </td>
             <td>26.08 开学季</td>
@@ -487,31 +543,16 @@
             <td>P3</td>
             <td>
               <div class="sku-name">阴山燕麦·能量代餐棒</div>
-              <div style="font-size:11.5px;color:var(--ink-soft);margin-top:4px;">35g×8 根 户外便携</div>
+              <div style="font-size:11.5px;color:var(--ink-soft);margin-top:4px;">35g×8 根户外便携</div>
             </td>
             <td>能量棒</td>
-            <td>即食 + 户外野餐</td>
+            <td>即食 + 户外野餐 + 健身补能</td>
             <td>健身族 / 户外族</td>
             <td>
-              燕麦+坚果+椰香，即食代餐 / 30 秒补能
-              <div class="anchor">对位 Q4 报告 · 善缘佳油栗仁即食 <strong>336w</strong>（即食方便 31506w）</div>
+              燕麦+坚果+椰香，30 秒补能 / 即食方便
+              <div class="anchor">对位 Q4 报告 · 善缘佳油栗仁即食 <strong>336w</strong> / 即食方便场景 <strong>31506w</strong></div>
             </td>
             <td>26.Q4 试水</td>
-          </tr>
-          <tr class="p3">
-            <td>P3</td>
-            <td>
-              <div class="sku-name">阴山燕麦·烘焙原料粉（B端+家用）</div>
-              <div style="font-size:11.5px;color:var(--ink-soft);margin-top:4px;">500g 烘焙粉</div>
-            </td>
-            <td>烘焙原料</td>
-            <td>家庭烘焙 / 烘焙店配料</td>
-            <td>烘焙爱好者 / B 端</td>
-            <td>
-              裸燕麦磨粉，可替代部分小麦粉，做低 GI 烘焙原料
-              <div class="anchor">对位 Q3 报告 · 皇家小虎马苏里拉芝士碎 <strong>307w</strong>（烘焙辅料赛道）</div>
-            </td>
-            <td>26.Q4 上线</td>
           </tr>
         </tbody>
       </table>
@@ -529,21 +570,24 @@
     <div class="pit-grid">
       <div class="pit-card">
         <div class="pit-no">01</div>
-        <h4>"中老年送父母" ≠ 简单做大字体包装</h4>
-        <p>Q4 中老年爆款（蒙牛悠瑞 1258w / 优驼 735w）真正的胜点是 <strong>"月用量盒装 + 易冲调 + 有机/低GI/富硒/高蛋白等单一硬指标"</strong>。
-        阴山优麦做中老年线必须把"低 GI + 易吞咽 + 月用量礼盒"做成显性卖点，而不是仅靠"裸燕麦原料"。避免做成"中老年版袋装麦片"，月销天花板会很低。</p>
+        <h4>"中老年三场景" ≠ 一款单品打三场景</h4>
+        <p>体重 / 血糖 / 肠道是<strong>三组完全不同的中老年痛点</strong>，研究/沟通话语体系各有专科背书。
+        如把三诉求塞进一款"全能燕麦粉"，会出现"什么都讲、什么都浅"的红海化结果。
+        建议<strong>P0 双款分轨：控糖款独立做（黑麦+桑叶） + 肠道款独立做（益生菌+亚麻籽）</strong>，控重款放 P1 做横扫。每款用单一数字化卖点（低GI 值 / β-葡聚糖含量 / 益生菌活菌数）做硬证据。</p>
       </div>
       <div class="pit-card">
         <div class="pit-no">02</div>
-        <h4>规避"高蛋白"单一卖点的红海</h4>
-        <p>Q4 高蛋白低脂卖点 SKU 254 个 / GMV 10796w，赛道已极度拥挤（永和豆浆 1271w / 蒙牛小蛮腰脱脂奶粉 487w 占主流）。
-        燕麦如果只打"高蛋白"会被豆浆/驼奶/脱脂奶粉降维打击。<strong>必须把"低 GI + β-葡聚糖膳食纤维 + 黄金产区有机"三标签捆绑成"控糖型谷物"心智</strong>，差异化避红海。</p>
+        <h4>规避"高蛋白"红海 + "水果麦片"下行陷阱</h4>
+        <p>行业基线显示<strong>天猫水果麦片同比 -4.9%</strong> 已下行，王饱饱、欧扎克、福事多等水果麦片头部品牌同比跌 50-82%；
+        与此同时 Q4 高蛋白低脂卖点 SKU 254 个/GMV 10796w 已挤满（永和豆浆 1271w / 蒙牛小蛮腰 487w 主流）。
+        <strong>燕麦如果走水果麦片增量 SKU 或单打"高蛋白"，会被降维打击</strong>。必须把"低 GI + β-葡聚糖 + 黄金产区有机"三标签捆绑成"控糖型谷物"心智，跳出红海。</p>
       </div>
       <div class="pit-card">
         <div class="pit-no">03</div>
-        <h4>礼盒线警惕"做完即死"</h4>
-        <p>Q4 礼盒送礼 23181w 看起来大，但 90% GMV 集中在双11/中秋/年货三个窗口。
-        单品研发 50w 预算如果一次性 ALL IN 礼盒，<strong>非节令期 ROI 会断崖</strong>。建议 P0 礼盒做成"月用量装即礼盒"结构（如黄精五黑 30 条/盒），让礼盒装在非节令期变身"月度自购品"，对位喜纯/优驼/燕之屋的"日常装+礼盒装一体"打法（喜纯黄精五黑膏 425w 模型）。</p>
+        <h4>守住"纯燕第一"心智，慎做品类稀释</h4>
+        <p>行业基线显示阴山在抖音<strong>纯燕排名第 1（5651w / 21%）</strong>，TOP10 中唯一以纯燕为主；但天猫整体 25 年同比 -36.73%（行业头部普跌 30%+）。
+        说明"纯燕第一"是稀缺资产但<strong>需主动喂养</strong>。拓品时所有新 SKU 都必须挂"裸燕麦黄金产区"原料 ID + 阴山有机认证视觉，避免做成无品牌识别的"杂粮代餐粉/儿童麦片"类通货 SKU。
+        预算 50w 内优先 P0 双款，P3 烘焙原料/能量棒做品类延伸但<strong>非主推动作</strong>。</p>
       </div>
     </div>
   </section>
@@ -553,8 +597,9 @@
     <div class="row">
       <div class="item">
         <strong>数据来源：</strong>
-        视频号小店 25Q3 食饮品类趋势报告（2025-07-01 — 2025-09-30，GMV ¥33.0 亿 / 10650 SKU）
-        ｜ 25Q4 食饮品类趋势报告（2025-10-01 — 2025-12-31，GMV ¥27.4 亿 / 9512 SKU）
+        ① 燕麦行业市场分享报告 · 内部版（欧睿国际/天猫/抖音 · 2024-2025 全年）｜
+        ② 视频号小店 25Q3 食饮品类趋势报告（2025-07-01 — 2025-09-30 · GMV ¥33.0 亿 / 10650 SKU）｜
+        ③ 25Q4 食饮品类趋势报告（2025-10-01 — 2025-12-31 · GMV ¥27.4 亿 / 9512 SKU）
       </div>
     </div>
     <div class="row" style="margin-top:8px;">
@@ -567,8 +612,8 @@
       <div class="item"><strong>客户：</strong>阴山优麦（成长期 / 内蒙阴山黄金产区 / 单品研发 ≤ 50w）</div>
     </div>
     <div class="row" style="margin-top:8px;">
-      <div class="item"><strong>方法论：</strong>原料基底不变量 → 口味 × 场景 × 形态 三维拓品 → 以"中老年送父母线"为客户特别诉求专线</div>
-      <div class="item">Editorial Strategy Brief · Vol.01 / 26H2</div>
+      <div class="item"><strong>方法论：</strong>原料基底不变量 → 口味 × 场景 × 形态 三维拓品 → 客户特别诉求专线 = 中老年体重/血糖/肠道三轨</div>
+      <div class="item">Editorial Strategy Brief · Vol.02 / 26H2</div>
     </div>
   </footer>
 
